@@ -1,0 +1,501 @@
+ticker,name,cik
+VRTX,VERTEX PHARMACEUTICALS INC / MA,875320
+REGN,"REGENERON PHARMACEUTICALS, INC.",872589
+TAK,TAKEDA PHARMACEUTICAL CO LTD,1395064
+TEVA,TEVA PHARMACEUTICAL INDUSTRIES LTD,818686
+BIIB,BIOGEN INC.,875045
+JHPCY,"Jiangsu Hengrui Pharmaceuticals Co., Ltd./ADR",2071868
+RPRX,Royalty Pharma plc,1802768
+WST,WEST PHARMACEUTICAL SERVICES INC,105770
+UTHR,UNITED THERAPEUTICS Corp,1082554
+ALNY,"ALNYLAM PHARMACEUTICALS, INC.",1178670
+BNTX,BioNTech SE,1776985
+ZBH,"ZIMMER BIOMET HOLDINGS, INC.",1136869
+SMMT,Summit Therapeutics Inc.,1599298
+ASND,Ascendis Pharma A/S,1612042
+BBIO,"BridgeBio Pharma, Inc.",1743881
+NBIX,NEUROCRINE BIOSCIENCES INC,914475
+JAZZ,Jazz Pharmaceuticals plc,1232524
+KYMR,"Kymera Therapeutics, Inc.",1815442
+BMRN,BIOMARIN PHARMACEUTICAL INC,1048477
+HALO,"HALOZYME THERAPEUTICS, INC.",1159036
+KRYS,"Krystal Biotech, Inc.",1711279
+MDGL,"MADRIGAL PHARMACEUTICALS, INC.",1157601
+TGTX,"TG THERAPEUTICS, INC.",1001316
+SYRE,"Spyre Therapeutics, Inc.",1636282
+PTGX,"Protagonist Therapeutics, Inc",1377121
+BIO,"BIO-RAD LABORATORIES, INC.",12208
+ORKA,"Oruka Therapeutics, Inc.",907654
+TXG,"10x Genomics, Inc.",1770787
+RYTM,"RHYTHM PHARMACEUTICALS, INC.",1649904
+CORT,CORCEPT THERAPEUTICS INC,1088856
+TWST,Twist Bioscience Corp,1581280
+KNSA,"Kiniksa Pharmaceuticals International, plc",1730430
+AMRX,"Amneal Pharmaceuticals, Inc.",1723128
+AXSM,"Axsome Therapeutics, Inc.",1579428
+MIRM,"Mirum Pharmaceuticals, Inc.",1759425
+CGON,"CG Oncology, Inc.",1991792
+ARWR,"ARROWHEAD PHARMACEUTICALS, INC.",879407
+DNTH,"Dianthus Therapeutics, Inc. /DE/",1690585
+LGND,LIGAND PHARMACEUTICALS INC,886163
+TVTX,"Travere Therapeutics, Inc.",1438533
+RLAY,"Relay Therapeutics, Inc.",1812364
+ADPT,Adaptive Biotechnologies Corp,1478320
+BLTE,"BELITE BIO, INC",1889109
+PTCT,"PTC THERAPEUTICS, INC.",1070081
+XENE,Xenon Pharmaceuticals Inc.,1582313
+EWTX,"Edgewise Therapeutics, Inc.",1710072
+DFTX,"Definium Therapeutics, Inc.",1813814
+COGT,"Cogent Biosciences, Inc.",1622229
+VRDN,"Viridian Therapeutics, Inc.\DE",1590750
+TNGX,"Tango Therapeutics, Inc.",1819133
+IONS,IONIS PHARMACEUTICALS INC,874015
+ARQT,"Arcutis Biotherapeutics, Inc.",1787306
+AMLX,"Amylyx Pharmaceuticals, Inc.",1658551
+IBRX,"ImmunityBio, Inc.",1326110
+MBX,"MBX Biosciences, Inc.",1776111
+SHTPY,SCHOTT Pharma AG & Co. KGaA/ADR,2018852
+TARS,"Tarsus Pharmaceuticals, Inc.",1819790
+CRSP,CRISPR Therapeutics AG,1674416
+XERS,"Xeris Biopharma Holdings, Inc.",1867096
+AVRX,"Avere Therapeutics, Inc.",1661059
+ELVN,"Enliven Therapeutics, Inc.",1672619
+ABCL,AbCellera Biologics Inc.,1703057
+VKTX,"Viking Therapeutics, Inc.",1607678
+DNLI,Denali Therapeutics Inc.,1714899
+PLSE,"PULSE BIOSCIENCES, INC.",1625101
+DYN,"Dyne Therapeutics, Inc.",1818794
+GRDN,"Guardian Pharmacy Services, Inc.",1802255
+LEGN,Legend Biotech Corp,1801198
+ACAD,ACADIA PHARMACEUTICALS INC,1070494
+TLX,Telix Pharmaceuticals Ltd,2007191
+BRVE,"Braveheart Bio, Inc.",2131524
+IOVA,"IOVANCE BIOTHERAPEUTICS, INC.",1425205
+ADMA,"ADMA BIOLOGICS, INC.",1368514
+NAMS,NewAmsterdam Pharma Co N.V.,1936258
+BEAM,Beam Therapeutics Inc.,1745999
+IDYA,"IDEAYA Biosciences, Inc.",1676725
+LYCA,"Lycia Therapeutics, Inc.",1806540
+PVLA,"PALVELLA THERAPEUTICS, INC.",1583648
+CLDX,"Celldex Therapeutics, Inc.",744218
+NEO,NEOGENOMICS INC,1077183
+ALMR,"Alamar Biosciences, Inc.",2104204
+HRMY,"Harmony Biosciences Holdings, Inc.",1802665
+DMRA,"Damora Therapeutics, Inc.",1800315
+RGC,Regencell Bioscience Holdings Ltd,1829667
+COAG,"Hemab Therapeutics Holdings, Inc.",2114044
+RCUS,"Arcus Biosciences, Inc.",1724521
+STOK,"Stoke Therapeutics, Inc.",1623526
+TRVI,"Trevi Therapeutics, Inc.",1563880
+LKFT,Lakefront Biotherapeutics NV,1421876
+TRAX,"First Tracks Biotherapeutics, Inc.",2091349
+VERA,"Vera Therapeutics, Inc.",1831828
+AUPH,Aurinia Pharmaceuticals Inc.,1600620
+ETON,"Eton Pharmaceuticals, Inc.",1710340
+BHVN,Biohaven Ltd.,1935979
+RARE,Ultragenyx Pharmaceutical Inc.,1515673
+NUVB,Nuvation Bio Inc.,1811063
+KRSA,"Korsana Biosciences, Inc.",1755237
+RXRX,"RECURSION PHARMACEUTICALS, INC.",1601830
+MAZE,"Maze Therapeutics, Inc.",1842295
+BCRX,BIOCRYST PHARMACEUTICALS INC,882796
+AGIO,"AGIOS PHARMACEUTICALS, INC.",1439222
+ANIP,ANI PHARMACEUTICALS INC,1023024
+KLRA,"Kailera Therapeutics, Inc.",2096997
+TYRA,"Tyra Biosciences, Inc.",1863127
+PRCT,PROCEPT BioRobotics Corp,1588978
+NRIX,"Nurix Therapeutics, Inc.",1549595
+ZBIO,"Zenas BioPharma, Inc.",1953926
+AVLN,Avalyn Pharma Inc.,1540171
+VIR,"Vir Biotechnology, Inc.",1706431
+ADRX,"ADARx Pharmaceuticals, Inc.",1802369
+WWB,WINDWARD BIO GROUP AG,2145089
+TRLN,"TREELINE BIOSCIENCES, INC.",1162194
+GENB,"Generate Biomedicines, Inc.",2100782
+AAPG,ASCENTAGE PHARMA GROUP INTERNATIONAL,2023311
+ANAB,"ANAPTYSBIO, INC",1370053
+URGN,UroGen Pharma Ltd.,1668243
+SRPT,"Sarepta Therapeutics, Inc.",873303
+GPCR,Structure Therapeutics Inc.,1888886
+BBNX,"Beta Bionics, Inc.",1674632
+CTY,"CITY THERAPEUTICS, INC.",2143850
+LBRX,LB PHARMACEUTICALS INC,1691082
+RAPP,"Rapport Therapeutics, Inc.",2012593
+VOR,Vor Biopharma Inc.,1817229
+AMPH,"Amphastar Pharmaceuticals, Inc.",1297184
+NTLA,"Intellia Therapeutics, Inc.",1652130
+CBIO,"CRESCENT BIOPHARMA, INC.",1253689
+SLN,Silence Therapeutics plc,1479615
+OCUL,"OCULAR THERAPEUTIX, INC",1393434
+MLTX,MoonLake Immunotherapeutics,1821586
+MLYS,"Mineralys Therapeutics, Inc.",1933414
+SPTX,"Seaport Therapeutics, Inc.",2042347
+JBIO,"Jade Biosciences, Inc.",1798749
+CSTL,CASTLE BIOSCIENCES INC,1447362
+INBX,"Inhibrx Biosciences, Inc.",2007919
+IRWD,IRONWOOD PHARMACEUTICALS INC,1446847
+NBTX,Nanobiotix S.A.,1760854
+RAJAF,"TFA Therapeutics, Inc.",1885680
+IAM,"Iambic Therapeutics, Inc.",1997038
+NKTR,NEKTAR THERAPEUTICS,906709
+MTRI,"Mentari Therapeutics, Inc.",1728328
+OBX,"Obsidian Therapeutics, Inc.",2130606
+ORIC,"Oric Pharmaceuticals, Inc.",1796280
+AKTS,"Aktis Oncology, Inc.",2035832
+SGP,"SpyGlass Pharma, Inc.",1778922
+CTKB,"Cytek Biosciences, Inc.",1831915
+CRVS,"Corvus Pharmaceuticals, Inc.",1626971
+ODTX,"Odyssey Therapeutics, Inc.",1882782
+COLL,"COLLEGIUM PHARMACEUTICAL, INC",1267565
+LXRX,"LEXICON PHARMACEUTICALS, INC.",1062822
+GLUE,"Monte Rosa Therapeutics, Inc.",1826457
+SANA,"Sana Biotechnology, Inc.",1770121
+BBTX,"Bambusa Therapeutics, Inc.",2044950
+ATTO,"Attovia Therapeutics, Inc.",2058707
+SLDB,Solid Biosciences Inc.,1707502
+HELP,Helus Pharma Inc.,1833141
+LTGO,"Latigo Biotherapeutics, Inc.",2056611
+AURA,"Aura Biosciences, Inc.",1501796
+SNDX,Syndax Pharmaceuticals Inc,1395937
+BVS,Bioventus Inc.,1665988
+AVZO,"Avenzo Therapeutics, Inc.",1739410
+RIGL,RIGEL PHARMACEUTICALS INC,1034842
+IRLA,IRulya Therapeutics Inc.,1662774
+SGMT,Sagimet Biosciences Inc.,1400118
+CLYM,"Climb Bio, Inc.",1768446
+OBIO,"Orchestra BioMed Holdings, Inc.",1814114
+OLMA,"Olema Oncology, Inc.",1750284
+FENC,FENNEC PHARMACEUTICALS INC.,1211583
+KURA,"Kura Oncology, Inc.",1422143
+ABUS,Arbutus Biopharma Corp,1447028
+BCAX,Bicara Therapeutics Inc.,2023658
+ACRS,"Aclaris Therapeutics, Inc.",1557746
+NVCT,"Nuvectis Pharma, Inc.",1875558
+JANX,"Janux Therapeutics, Inc.",1817713
+ETRA,"Electra Therapeutics, Inc.",2088082
+TRXB,"TRex Bio, Inc.",2139097
+ZVRA,"ZEVRA THERAPEUTICS, INC.",1434647
+ENTX,Entera Bio Ltd.,1638097
+AVBP,"ArriVent BioPharma, Inc.",1868279
+DMAC,DiaMedica Therapeutics Inc.,1401040
+DSGN,"Design Therapeutics, Inc.",1807120
+YDES,YD Bio Ltd,2011674
+FDMT,"4D Molecular Therapeutics, Inc.",1650648
+MNPR,Monopar Therapeutics,1645469
+AQST,"Aquestive Therapeutics, Inc.",1398733
+IMMX,"Immix Biopharma, Inc.",1873835
+INDP,"Indaptus Therapeutics, Inc.",1857044
+CGEM,"Cullinan Therapeutics, Inc.",1789972
+PACB,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",1299130
+OVID,Ovid Therapeutics Inc.,1636651
+PHAT,"Phathom Pharmaceuticals, Inc.",1783183
+ASMB,"ASSEMBLY BIOSCIENCES, INC.",1426800
+LYEL,"Lyell Immunopharma, Inc.",1806952
+RGNX,REGENXBIO Inc.,1590877
+CTMX,"CytomX Therapeutics, Inc.",1501989
+DNA,"Ginkgo Bioworks Holdings, Inc.",1830214
+AVTX,"Avalo Therapeutics, Inc.",1534120
+NIKA,"NIKA PHARMACEUTICALS, INC",1145604
+TECX,"Tectonic Therapeutic, Inc.",1681087
+SPRY,"ARS Pharmaceuticals, Inc.",1671858
+GYRE,"GYRE THERAPEUTICS, INC.",1124105
+BLSM,"BlossomHill Therapeutics, Inc.",1839970
+CCCC,"C4 Therapeutics, Inc.",1662579
+PBYI,"PUMA BIOTECHNOLOGY, INC.",1401667
+MPLT,"MapLight Therapeutics, Inc.",1770069
+PRLD,Prelude Therapeutics Inc,1678660
+STLN,"Starling Oncology, Inc.",1799191
+CTNM,"Contineum Therapeutics, Inc.",1855175
+RLMD,"RELMADA THERAPEUTICS, INC.",1553643
+IPSC,"Century Therapeutics, Inc.",1850119
+KYTX,"Kyverna Therapeutics, Inc.",1994702
+DTIL,PRECISION BIOSCIENCES INC,1357874
+NWBO,NORTHWEST BIOTHERAPEUTICS INC,1072379
+QTTB,Q32 Bio Inc.,1661998
+NAUT,"Nautilus Biotechnology, Inc.",1808805
+AVIR,"Atea Pharmaceuticals, Inc.",1593899
+DRUG,BRIGHT MINDS BIOSCIENCES INC.,1827401
+VCRE,Vicore Pharma Holding AB,2124403
+VNDA,Vanda Pharmaceuticals Inc.,1347178
+BORAY,"Bora Pharmaceuticals Co., Ltd./ADR",2097461
+PLX,"Protalix BioTherapeutics, Inc.",1006281
+SABS,"SAB Biotherapeutics, Inc.",1833214
+LRMR,"Larimar Therapeutics, Inc.",1374690
+ALT,"Altimmune, Inc.",1326190
+ELTP,ELITE PHARMACEUTICALS INC /NV/,1053369
+EBS,Emergent BioSolutions Inc.,1367644
+EIKN,"Eikon Therapeutics, Inc.",1861123
+AGMB,AgomAb Therapeutics NV,2020932
+CAMP,Camp4 Therapeutics Corp,1736730
+XFOR,"X4 Pharmaceuticals, Inc",1501697
+AUTL,Autolus Therapeutics plc,1730463
+VRXA,Veraxa Biotech AG - Post de-SPAC,2079109
+ENTA,ENANTA PHARMACEUTICALS INC,1177648
+INO,"INOVIO PHARMACEUTICALS, INC.",1055726
+LXEO,"Lexeo Therapeutics, Inc.",1907108
+PYXS,"Pyxis Oncology, Inc.",1782223
+ALLO,"Allogene Therapeutics, Inc.",1737287
+BNTC,Benitec Biopharma Inc.,1808898
+GALT,GALECTIN THERAPEUTICS INC,1133416
+RCKT,"ROCKET PHARMACEUTICALS, INC.",1281895
+LFCR,"LIFECORE BIOMEDICAL, INC. \DE\",1005286
+ANTX,"AN2 Therapeutics, Inc.",1880438
+ARCT,Arcturus Therapeutics Holdings Inc.,1768224
+NGEN,NERVGEN PHARMA CORP.,1751912
+BIOA,"BioAge Labs, Inc.",1709941
+KROS,"Keros Therapeutics, Inc.",1664710
+SCTX,"Scribe Therapeutics, Inc.",1853921
+ARTV,"Artiva Biotherapeutics, Inc.",1817241
+IKT,"Inhibikase Therapeutics, Inc.",1750149
+BFNH,"BIOFORCE NANOSCIENCES HOLDINGS, INC.",1310488
+BCYC,BICYCLE THERAPEUTICS PLC,1761612
+ADCT,ADC Therapeutics SA,1771910
+NNNN,Anbio Biotechnology,1982708
+IMRX,Immuneering Corp,1790340
+LCTX,"Lineage Cell Therapeutics, Inc.",876343
+ANIK,"Anika Therapeutics, Inc.",898437
+CADL,"Candel Therapeutics, Inc.",1841387
+YARW,"Yarrow Bioscience, Inc.",1566044
+TARA,"Protara Therapeutics, Inc.",1359931
+PALI,"PALISADE BIO, INC.",1357459
+CUVL,Clinuvel Pharmaceuticals Ltd,1290877
+FTH,"Faeth Therapeutics, Inc.",1829802
+ACIU,AC Immune SA,1651625
+WHWK,"Whitehawk Therapeutics, Inc.",1422142
+ABEO,ABEONA THERAPEUTICS INC.,318306
+EPRX,EUPRAXIA PHARMACEUTICALS INC.,1581178
+RNAC,"Cartesian Therapeutics, Inc.",1453687
+TTRX,Turn Therapeutics Inc.,2023016
+CSBR,"CHAMPIONS ONCOLOGY, INC.",771856
+ORMP,ORAMED PHARMACEUTICALS INC.,1176309
+ALXO,ALX ONCOLOGY HOLDINGS INC,1810182
+NAGE,"Niagen Bioscience, Inc.",1386570
+KRRO,"Korro Bio, Inc.",1703647
+RNA,"Atrium Therapeutics, Inc.",2093101
+CPIX,CUMBERLAND PHARMACEUTICALS INC,1087294
+CMPX,"Compass Therapeutics, Inc.",1738021
+STRO,"SUTRO BIOPHARMA, INC.",1382101
+SION,"Sionna Therapeutics, Inc.",2036042
+MSLE,Satellos Bioscience Inc.,1421642
+TRDA,"Entrada Therapeutics, Inc.",1689375
+PLYX,"Polaryx Therapeutics, Inc.",2075320
+ZNTL,"Zentalis Pharmaceuticals, Inc.",1725160
+ENGN,enGene Therapeutics Inc.,1980845
+UNCY,"Unicycive Therapeutics, Inc.",1766140
+FHTX,Foghorn Therapeutics Inc.,1822462
+BBOT,"BridgeBio Oncology Therapeutics, Inc.",1869105
+RANI,"Rani Therapeutics Holdings, Inc.",1856725
+RMTX,"Remix Therapeutics, Inc.",1787297
+FATE,FATE THERAPEUTICS INC,1434316
+PRQR,ProQR Therapeutics N.V.,1612940
+BETRF,BetterLife Pharma Inc.,1464165
+BDSX,BIODESIX INC,1439725
+BNR,Burning Rock Biotech Ltd,1792267
+NRXP,"NRX Pharmaceuticals, Inc.",1719406
+SPRB,"SPRUCE BIOSCIENCES, INC.",1683553
+FFM,Fairmount Biotech Opportunities Corp.,2160342
+OKUR,"OnKure Therapeutics, Inc.",1637715
+ELDN,"Eledon Pharmaceuticals, Inc.",1404281
+CRDL,Cardiol Therapeutics Inc.,1702123
+MENS,Jyong Biotech Ltd.,1954488
+NBP,NovaBridge Biosciences,1778016
+ANVS,"Annovis Bio, Inc.",1477845
+OKYO,OKYO Pharma Ltd,1849296
+UPB,"Upstream Bio, Inc.",2022626
+CATX,"Perspective Therapeutics, Inc.",728387
+VTVT,vTv Therapeutics Inc.,1641489
+OTLK,"Outlook Therapeutics, Inc.",1649989
+ATRA,"Atara Biotherapeutics, Inc.",1604464
+AKBA,"Akebia Therapeutics, Inc.",1517022
+RTSN,"Retension Pharmaceuticals, Inc.",2002988
+LENZ,"LENZ Therapeutics, Inc.",1815776
+ZURA,Zura Bio Ltd,1855644
+PMVP,"PMV Pharmaceuticals, Inc.",1699382
+CHRS,"Coherus Oncology, Inc.",1512762
+GBCMF,Global Bio-chem Technology Group Co. Ltd / ADR,1454475
+CABA,"Cabaletta Bio, Inc.",1759138
+CAPR,"CAPRICOR THERAPEUTICS, INC.",1133869
+KZIA,KAZIA THERAPEUTICS LTD,1075880
+IPHA,Innate Pharma SA,1598599
+HURA,"TuHURA Biosciences, Inc./NV",1498382
+CLYD,"Clywedog Therapeutics Holdings, Inc.",2094256
+ARMP,"Armata Pharmaceuticals, Inc.",921114
+COYA,"Coya Therapeutics, Inc.",1835022
+ZYBT,Zhengye Biotechnology Holding Ltd,1975641
+KBLB,"Kraig Biocraft Laboratories, Inc.",1413119
+AZR,"Azora Therapeutics, Inc. (DE)",1513525
+ANIX,Anixa Biosciences Inc,715446
+BDTX,"Black Diamond Therapeutics, Inc.",1701541
+VYGR,"Voyager Therapeutics, Inc.",1640266
+CTOR,"CITIUS ONCOLOGY, INC.",1851484
+XBIT,XBiotech Inc.,1626878
+MAIA,"MAIA Biotechnology, Inc.",1878313
+FBIO,"Fortress Biotech, Inc.",1429260
+CGTX,COGNITION THERAPEUTICS INC,1455365
+ALDX,"Aldeyra Therapeutics, Inc.",1341235
+BHIC,"BioScience Health Innovations, Inc.",1784440
+XLO,"Xilio Therapeutics, Inc.",1840233
+VRCA,Verrica Pharmaceuticals Inc.,1660334
+INKT,"MiNK Therapeutics, Inc.",1840229
+GWLL,"GOLDENWELL BIOTECH, INC.",1800373
+GOSS,"Gossamer Bio, Inc.",1728117
+SPRO,"Spero Therapeutics, Inc.",1701108
+AURX,"Nuo Therapeutics, Inc.",1091596
+ELOX,"Eloxx Pharmaceuticals, Inc.",1035354
+TNYA,"Tenaya Therapeutics, Inc.",1858848
+PDSB,PDS Biotechnology Corp,1472091
+CRBP,"Corbus Pharmaceuticals Holdings, Inc.",1595097
+HOWL,"Werewolf Therapeutics, Inc.",1785530
+TNXP,Tonix Pharmaceuticals Holding Corp.,1430306
+CUE,"Cue Biopharma, Inc.",1645460
+SER,"Serina Therapeutics, Inc.",1708599
+TENX,"TENAX THERAPEUTICS, INC.",34956
+HRTX,"HERON THERAPEUTICS, INC. /DE/",818033
+MREO,Mereo BioPharma Group plc,1719714
+MIST,Milestone Pharmaceuticals Inc.,1408443
+IBIO,"iBio, Inc.",1420720
+CRDF,"Cardiff Oncology, Inc.",1213037
+GRCE,"Grace Therapeutics, Inc.",1444192
+RNTX,"Rein Therapeutics, Inc.",1420565
+NMRA,"Neumora Therapeutics, Inc.",1885522
+IMA,"ImageneBio, Inc.",1835579
+TIL,"Instil Bio, Inc.",1789769
+HBIO,HARVARD BIOSCIENCE INC,1123494
+BMEA,"Biomea Fusion, Inc.",1840439
+GANX,"Gain Therapeutics, Inc.",1819411
+PLRX,"PLIANT THERAPEUTICS, INC.",1746473
+SMNR,"Semnur Pharmaceuticals, Inc.",1913577
+BIOF,"BLUE BIOFUELS, INC.",1549145
+LONA,"LeonaBio, Inc.",1620463
+CRBU,"Caribou Biosciences, Inc.",1619856
+EDSA,"Edesa Biotech, Inc.",1540159
+TELA,"TELA Bio, Inc.",1561921
+RAPH,Raphael Pharmaceutical Inc.,1415397
+CPHI,"CHINA PHARMA HOLDINGS, INC.",1106644
+TTIPF,"Thiogenesis Therapeutics, Corp.",1877778
+IDXG,"INTERPACE BIOSCIENCES, INC.",1054102
+ABVC,"ABVC BIOPHARMA, INC.",1173313
+ONCY,ONCOLYTICS BIOTECH INC,1129928
+PTHS,Pelthos Therapeutics Inc.,1919246
+FLNA,"FILANA THERAPEUTICS, INC.",1069530
+IGC,"IGC Pharma, Inc.",1326205
+INMB,Inmune Bio Inc.,1711754
+ATHE,ALTERITY THERAPEUTICS LTD,1131343
+ATNM,"Actinium Pharmaceuticals, Inc.",1388320
+CNTB,Connect Biopharma Holdings Ltd,1835268
+KLRS,"Kalaris Therapeutics, Inc.",1754068
+BTMD,biote Corp.,1819253
+BKAIF,"BioKey (Cayman), Inc.",2108359
+NSRX,Nasus Pharma Ltd,2029039
+ELTX,"Elicio Therapeutics, Inc.",1601485
+ESLA,"Estrella Immunopharma, Inc.",1844417
+MGX,"Metagenomi Therapeutics, Inc.",1785279
+TXMD,"TherapeuticsMD, Inc.",25743
+BHST,BIOHARVEST SCIENCES INC.,1723464
+AARD,"Aardvark Therapeutics, Inc.",1774857
+COCP,"Cocrystal Pharma, Inc.",1412486
+QNRX,Quoin Pharmaceuticals Ltd.,1671502
+AKTX,Akari Therapeutics Plc,1541157
+BCTX,BriaCell Therapeutics Corp.,1610820
+BLGO,"BIOLARGO, INC.",880242
+BIOE,Bio Essence Corp,1723059
+TELO,"Telomir Pharmaceuticals, Inc.",1971532
+DWTX,"Dogwood Therapeutics, Inc.",1818844
+ACRV,"Acrivon Therapeutics, Inc.",1781174
+SHPH,"Shuttle Pharmaceuticals Holdings, Inc.",1757499
+ATOS,"ATOSSA THERAPEUTICS, INC.",1488039
+NEUP,Neuphoria Therapeutics Inc.,1191070
+BNGO,"Bionano Genomics, Inc.",1411690
+JSPR,"Jasper Therapeutics, Inc.",1788028
+RNAZ,"Transcode Therapeutics, Inc.",1829635
+PVCT,"PROVECTUS BIOPHARMACEUTICALS, INC.",315545
+KTTA,Pasithea Therapeutics Corp.,1841330
+MRKR,"Marker Therapeutics, Inc.",1094038
+MCRB,"Seres Therapeutics, Inc.",1609809
+ACET,"Adicet Bio, Inc.",1720580
+CTXR,"Citius Pharmaceuticals, Inc.",1506251
+ABOS,"Acumen Pharmaceuticals, Inc.",1576885
+BOLT,"Bolt Biotherapeutics, Inc.",1641281
+CMMB,Chemomab Therapeutics Ltd.,1534248
+INTI,"Inhibitor Therapeutics, Inc.",1042418
+TVRD,"Tvardi Therapeutics, Inc.",1346830
+ALGS,"Aligos Therapeutics, Inc.",1799448
+ACTU,"ACTUATE THERAPEUTICS, INC.",1652935
+BFRI,Biofrontera Inc.,1858685
+AEON,"AEON Biopharma, Inc.",1837607
+HEPA,"Hepion Pharmaceuticals, Inc.",1583771
+CNTX,Context Therapeutics Inc.,1842952
+LSTA,"LISATA THERAPEUTICS, INC.",320017
+TCRT,"Alaunos Therapeutics, Inc.",1107421
+ATYR,aTYR PHARMA INC,1339970
+LEXX,Lexaria Bioscience Corp.,1348362
+PBM,PSYENCE BIOMEDICAL LTD.,1985062
+BSEM,"BioStem Technologies, Inc.",1658678
+BIOX,Bioceres Crop Solutions Corp.,1769484
+PBSV,"Pharma-Bio Serv, Inc.",1304161
+KYNB,"KYNTRA BIO, INC.",921299
+BCLI,BRAINSTORM CELL THERAPEUTICS INC.,1137883
+ENSC,"Ensysce Biosciences, Inc.",1716947
+BCDA,"BioCardia, Inc.",925741
+INTS,"INTENSITY THERAPEUTICS, INC.",1567264
+CVKD,"Cadrenal Therapeutics, Inc.",1937993
+BICX,BioCorRx Inc.,1443863
+QNTM,Quantum Biopharma Ltd.,1771885
+TCRX,"TScan Therapeutics, Inc.",1783328
+PURE,"PURE BIOSCIENCE, INC.",1006028
+APUS,"Apimeds Pharmaceuticals US, Inc.",1894525
+LIMN,"Liminatus Pharma, Inc.",1971387
+GTHP,GUIDED THERAPEUTICS INC,924515
+BYAH,"Park Ha Biological Technology Co., Ltd.",1986247
+BIVI,BIOVIE INC.,1580149
+GDTC,CytoMed Therapeutics Ltd,1873093
+DARE,"Dare Bioscience, Inc.",1401914
+VTGN,"Vistagen Therapeutics, Inc.",1411685
+MBRX,"Moleculin Biotech, Inc.",1659617
+TPST,"Tempest Therapeutics, Inc.",1544227
+XTLB,XTL BIOPHARMACEUTICALS LTD,1023549
+RGNT,REGENTIS BIOMATERIALS LTD.,1912966
+CNSP,"CNS Pharmaceuticals, Inc.",1729427
+UPC,Universe Pharmaceuticals INC,1809616
+CURX,Curanex Pharmaceuticals Inc,2025942
+CSCIF,COSCIENS Biopharma Inc.,1113423
+BMRA,BIOMERICA INC,73290
+BNET,BION ENVIRONMENTAL TECHNOLOGIES INC,875729
+VESI,"Vesicor Therapeutics Holdings, Inc.",2000775
+PCSA,"Processa Pharmaceuticals, Inc.",1533743
+PHIO,Phio Pharmaceuticals Corp.,1533040
+SNOA,"Sonoma Pharmaceuticals, Inc.",1367083
+ADXN,Addex Therapeutics Ltd.,1574232
+ACXP,"Acurx Pharmaceuticals, Inc.",1736243
+BIOT,INSTINCT BIO TECHNICAL CO HOLDINGS INC.,2072188
+AVAI,"AVAI BIO, INC.",1740797
+INBS,INTELLIGENT BIO SOLUTIONS INC.,1725430
+PPCB,"Propanc Biopharma, Inc.",1517681
+CTTH,"CTT PHARMACEUTICAL HOLDINGS, INC.",1035422
+OTLC,"Oncotelic Therapeutics, Inc.",908259
+INNPF,INNOCAN PHARMA Corp,1889791
+CLRB,"Cellectar Biosciences, Inc.",1279704
+SKYE,"Skye Bioscience, Inc.",1516551
+BGMS,"Bio Green Med Solution, Inc.",1130166
+GTBP,"GT Biopharma, Inc.",109657
+CANF,Can-Fite BioPharma Ltd.,1536196
+HCWB,HCW Biologics Inc.,1828673
+INBP,INTEGRATED BIOPHARMA INC,1016504
+ALLR,"Allarity Therapeutics, Inc.",1860657
+BKYI,BIO KEY INTERNATIONAL INC,1019034
+BGLC,BioNexus Gene Lab Corp,1737523
+SILO,"Silo Pharma, Inc.",1514183
+MIRA,"MIRA PHARMACEUTICALS, INC.",1904286
+RVPH,"REVIVA PHARMACEUTICALS HOLDINGS, INC.",1742927
+HKPD,"Cellyan Biotechnology Co., Ltd",2007702
+NIKI,"Niki BioSolutions, Inc.",1734005
+TRAW,"Traws Pharma, Inc.",1130598
+SNTI,"Senti Biosciences Holdings, Inc.",1854270
+KPRX,KIORA PHARMACEUTICALS INC,1372514
+LTRN,Lantern Pharma Inc.,1763950
+MDCX,Medicus Pharma Ltd.,1997296
+CLDI,"Calidi Biotherapeutics, Inc.",1855485
+VSBC,VITASPRING BIOMEDICAL CO. LTD.,1697884
+PASW,"Ping An Biomedical Co., Ltd.",1897532
+CUBT,Curative Biotechnology Inc,1400271
+BIAF,"bioAffinity Technologies, Inc.",1712762
